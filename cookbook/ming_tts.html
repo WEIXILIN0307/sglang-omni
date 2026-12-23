@@ -33,8 +33,9 @@
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../_static/css/custom_log.css?v=a64801f4" />
-    <link rel="stylesheet" type="text/css" href="../_static/css/custom_log.css?v=a64801f4" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom_log.css?v=3b484c19" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom_log.css?v=3b484c19" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/voxt_anim.css?v=cf61687c" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
@@ -42,7 +43,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
-    <script src="../_static/documentation_options.js?v=c52cfe39"></script>
+    <script src="../_static/documentation_options.js?v=83a61292"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -51,17 +52,19 @@
     <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'cookbook/ming_tts';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/js/sidebar_company_toggle.js?v=a607c0d6"></script>
     <script src="../_static/js/qwen3_omni_server_generator.js?v=d7738e8a"></script>
-    <script src="../_static/js/ming_omni_server_generator.js?v=7979a72f"></script>
+    <script src="../_static/js/ming_omni_server_generator.js?v=faabc35a"></script>
+    <script src="../_static/js/voxt_anim.js?v=29b2ca9c"></script>
     <link rel="icon" href="../_static/logo.ico"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Ming-3.0-asr-tiny" href="ming3_asr.html" />
-    <link rel="prev" title="LLaDA2.0-Uni" href="llada2_uni.html" />
+    <link rel="next" title="M·A·P" href="companies/map.html" />
+    <link rel="prev" title="Ming-Omni" href="ming_omni.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.1.9" />
-    <meta name="docbuild:last-update" content="Oct 23, 2026"/>
+  <meta name="docsearch:version" content="0.3.0" />
+    <meta name="docbuild:last-update" content="Dec 23, 2026"/>
   
     
     <script src="../_static/searchtools.js"></script>
@@ -206,53 +209,178 @@
     <div class="bd-toc-item navbar-nav active">
         <p aria-level="2" class="caption" role="heading"><span class="caption-text">Get Started</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../get_started/installation.html">Installation — CUDA</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../get_started/installation_apple_silicon.html">Installation — Apple Silicon</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../get_started/installation_npu.html">Installation — Ascend NPU</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../get_started/installation_xpu.html">Installation — Intel XPU</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../get_started/installation_cpu.html">Installation — Intel CPU</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../get_started/installation_musa.html">Installation — MUSA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">Welcome to SGLang-Omni</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../get_started/quickstart.html">Quickstart</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../get_started/installation.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../get_started/examples.html">Examples</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../get_started/troubleshooting.html">Troubleshooting</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Voxt</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../get_started/voxt.html">Quickstart</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../get_started/voxt-tutorials/en/index.html">Voxt tutorials</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/en/start.html">Install Voxt and download a speech model</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/en/byok.html">Set up Voxt with your own API key (BYOK)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/en/translate.html">Translate with Voxt</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/en/transcribe.html">Transcribe what you say with Voxt</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/en/rewrite.html">Rewrite text with Voxt</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../get_started/voxt-tutorials/index.html">Voxt 上手教程</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/start.html">安装 Voxt 和下载语音识别模型</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/byok.html">用自己的 API Key 配置 Voxt（BYOK）</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/translate.html">用 Voxt 翻译</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/transcribe.html">用 Voxt 把说的话转录成文字</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/voxt-tutorials/rewrite.html">用 Voxt 改写文字（转写）</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Other Platforms</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/installation_apple_silicon.html">Apple Silicon</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/installation_npu.html">Ascend NPU</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/installation_xpu.html">Intel XPU</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/installation_cpu.html">Intel CPU</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other_platforms/installation_musa.html">Moore Threads MUSA</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Cookbook</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="qwen3_tts.html">Qwen3 TTS</a></li>
-<li class="toctree-l1"><a class="reference internal" href="moss_tts.html">MOSS-TTS</a></li>
-<li class="toctree-l1"><a class="reference internal" href="whisper_asr.html">Whisper ASR</a></li>
-<li class="toctree-l1"><a class="reference internal" href="nemotron3_5_asr.html">Nemotron 3.5 ASR</a></li>
-<li class="toctree-l1"><a class="reference internal" href="moss_transcribe_diarize.html">MOSS-Transcribe-Diarize</a></li>
-<li class="toctree-l1"><a class="reference internal" href="fishaudio_s2_pro.html">Fish Audio S2-Pro</a></li>
-<li class="toctree-l1"><a class="reference internal" href="fun_cosyvoice3.html">Fun-CosyVoice3</a></li>
-<li class="toctree-l1"><a class="reference internal" href="nemotron_voicechat.html">NemotronLabs VoiceChat</a></li>
-<li class="toctree-l1"><a class="reference internal" href="personaplex.html">PersonaPlex</a></li>
-<li class="toctree-l1"><a class="reference internal" href="cosmos3_nano.html">Cosmos3 Nano serving</a></li>
-<li class="toctree-l1"><a class="reference internal" href="qwen3_omni.html">Qwen3-Omni</a></li>
-<li class="toctree-l1"><a class="reference internal" href="qwen3_asr.html">Qwen3-ASR</a></li>
-<li class="toctree-l1"><a class="reference internal" href="minicpm_o.html">MiniCPM-o</a></li>
-<li class="toctree-l1"><a class="reference internal" href="fun_asr.html">Fun-ASR-Nano</a></li>
-<li class="toctree-l1"><a class="reference internal" href="higgs_tts.html">Higgs TTS</a></li>
-<li class="toctree-l1"><a class="reference internal" href="moss_tts_local.html">MOSS-TTS-Local</a></li>
-<li class="toctree-l1"><a class="reference internal" href="nemotron_diarization.html">Nemotron 3 Diarization</a></li>
-<li class="toctree-l1"><a class="reference internal" href="fishaudio_drama3.html">Fish Audio Drama 3</a></li>
-<li class="toctree-l1"><a class="reference internal" href="minimax_music3.html">MiniMax Music 3</a></li>
-<li class="toctree-l1"><a class="reference internal" href="ming_omni.html">Ming-Omni</a></li>
-<li class="toctree-l1"><a class="reference internal" href="auk.html">AuK</a></li>
-<li class="toctree-l1"><a class="reference internal" href="zonos2.html">ZONOS2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="arkasr.html">ARK-ASR-3B</a></li>
-<li class="toctree-l1"><a class="reference internal" href="voxtral_tts.html">Voxtral TTS</a></li>
-<li class="toctree-l1"><a class="reference internal" href="dots_tts.html">dots.tts</a></li>
-<li class="toctree-l1"><a class="reference internal" href="llada2_uni.html">LLaDA2.0-Uni</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Ming-Omni-TTS</a></li>
-<li class="toctree-l1"><a class="reference internal" href="ming3_asr.html">Ming-3.0-asr-tiny</a></li>
-<li class="toctree-l1"><a class="reference internal" href="ming3_audio.html">Ming-3.0-audio-flash</a></li>
-<li class="toctree-l1"><a class="reference internal" href="ming3_tts.html">Ming-3.0-TTS</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/autoark_ai.html">AutoArk AI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="arkasr.html">ARK-ASR-3B</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/bilibili.html">Bilibili</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="gpt_sovits.html">GPT-SoVITS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index_translate.html">Index-Translate Omni and Index-Echo</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/boson_ai.html">Boson AI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="higgs_tts.html">Higgs TTS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/cohere.html">Cohere</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="cohere_asr_v2.html">Cohere Transcribe 2 Nano</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/dots_studio.html">Dots Studio</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="dots_tts.html">dots.tts</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/adventists_ai.html">Adventists AI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="sophon_realtime.html">Sophon-Realtime</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/fireredteam.html">FireRedTeam</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="firered_tts3.html">FireRedTTS3</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/fish_audio.html">Fish Audio</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="fishaudio_drama3.html">Fish Audio Drama 3</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fishaudio_realtime1_mini.html">Fish Audio Realtime1-Mini</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fishaudio_s2_pro.html">Fish Audio S2-Pro</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/fun_audio_llm.html">FunAudioLLM</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="fun_asr.html">Fun-ASR-Nano</a></li>
+<li class="toctree-l2"><a class="reference internal" href="fun_cosyvoice3.html">Fun-CosyVoice3</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/google_deepmind.html">Google DeepMind</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="magenta_rt3.html">Magenta RealTime 3</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/higurashi_ai.html">Higurashi AI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="haru.html">Haru</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="companies/inclusionai.html">InclusionAI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="llada2_uni.html">LLaDA2.0-Uni</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ming3_asr.html">Ming-3.0-asr-tiny</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ming3_audio.html">Ming-3.0-audio-flash</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ming3_tts.html">Ming-3.0-TTS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ming_omni.html">Ming-Omni</a></li>
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Ming-Omni-TTS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/map.html">M·A·P</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="yue2.html">YuE2</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/minimax.html">MiniMax</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="minimax_music3.html">MiniMax Music 3</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/mistral_ai.html">Mistral AI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="voxtral_tts.html">Voxtral TTS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/nvidia.html">NVIDIA</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="cosmos3_nano.html">Cosmos3 Nano serving</a></li>
+<li class="toctree-l2"><a class="reference internal" href="nemotron_diarization.html">Nemotron 3 Diarization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="nemotron3_5_asr.html">Nemotron 3.5 ASR</a></li>
+<li class="toctree-l2"><a class="reference internal" href="nemotron_transcribe.html">Nemotron Transcribe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="nemotron_voicechat.html">NemotronLabs VoiceChat</a></li>
+<li class="toctree-l2"><a class="reference internal" href="personaplex.html">PersonaPlex</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/openai.html">OpenAI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="whisper_asr.html">Whisper ASR</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/openbmb.html">OpenBMB</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="minicpm_o.html">MiniCPM-o</a></li>
+<li class="toctree-l2"><a class="reference internal" href="voxcpm.html">VoxCPM speech synthesis</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/openmoss.html">OpenMOSS</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="moss_transcribe_diarize.html">MOSS-Transcribe-Diarize</a></li>
+<li class="toctree-l2"><a class="reference internal" href="moss_tts.html">MOSS-TTS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="moss_tts_local.html">MOSS-TTS-Local</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/qwen.html">Qwen</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="qwen3_asr.html">Qwen3-ASR</a></li>
+<li class="toctree-l2"><a class="reference internal" href="qwen3_omni.html">Qwen3-Omni</a></li>
+<li class="toctree-l2"><a class="reference internal" href="qwen3_tts.html">Qwen3-TTS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/soul_ai_lab.html">Soul AI Lab</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="flashhead.html">FlashHead</a></li>
+<li class="toctree-l2"><a class="reference internal" href="liveact.html">SoulX-LiveAct</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/tencent.html">Tencent</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="auk.html">AuK</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hy_simulmt.html">Hy-SimulMT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="musetalk.html">MuseTalk</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/zyphra.html">Zyphra</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="zonos2.html">Zonos2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="zonos3.html">Zonos3</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/amphion.html">Amphion</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="amphionlive.html">AmphionLive-1.0</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="companies/other.html">Other</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="ellsa2.html">ELLSA 2</a></li>
+<li class="toctree-l2"><a class="reference internal" href="irodori_tts.html">Irodori-TTS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="miburi.html">MIBURI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sglive.html">SGLive: Voice Computer Use</a></li>
+</ul>
+</details></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">General Usage</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../basic_usage/qwen3_omni.html">Omni Model Usage</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/native_chat_stage.html">Native Chat Stage</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/audio_translations.html">Audio Translations</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/tts.html">TTS Model Usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../basic_usage/asr.html">ASR Model Usage</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../basic_usage/omni.html">Omni Model Usage</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/process_topology.html">Process Topology, Replicas, and GPU Sharing</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/tts_process_topology.html">TTS Process Topology</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/process_topology_migration.html">Process Topology Migration</a></li>
@@ -260,30 +388,44 @@
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/mps_dp.html">Same-GPU Data Parallelism with CUDA MPS</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../basic_usage/native_media_routes.html">Native Media Routes</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">MLX</span></p>
-<ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../mlx/index.html">MLX Path</a></li>
-</ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Developer Reference</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/main.html">Architecture</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/apiserver_design.html">API Server Design</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/pipeline.html">Pipeline Overview</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/full_duplex_interactive_model.html">Full Duplex Interactive Model</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/config.html">Config</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/adding_parameters.html">Adding a Parameter</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/communication.html">Communication</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/reference_encode_service.html">Reference Encode Service</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/profiler.html">Request-level profiler</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/qwen3_asr_concurrency_profile.html">Qwen3-ASR High-Concurrency Benchmark and Bottleneck Profile</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/full_duplex_bench.html">Full-Duplex-Bench runbook</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/full_duplex_metrics.html">Full-Duplex-Bench v1.0 unified metrics</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/tts_bench.html">TTS benchmark runbook</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/asr_bench.html">ASR benchmark runbook</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/omni_offline_bench.html">MiniCPM-o offline benchmark runbook</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/rl_admin_control.html">RL Admin Control</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/ci_labels.html">CI Workflows and Labels</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../developer_reference/bump_version.html">Bumping the SGLang Pin</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../developer_reference/sections/architecture_and_runtime.html">Architecture &amp; Runtime</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/main.html">Architecture</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/apiserver_design.html">API Server Design</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/pipeline.html">Pipeline Overview</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/communication.html">Communication</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/config.html">Config</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/adding_parameters.html">Adding a Parameter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/reference_encode_service.html">Reference Encode Service</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/rl_admin_control.html">RL Admin Control</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../developer_reference/sections/model_and_feature_guides.html">Model &amp; Feature Guides</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/tts_model_integration.html">TTS Model Integration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/full_duplex_guide.html">Full-Duplex Guide</a></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../developer_reference/mlx/index.html">Native MLX</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../developer_reference/mlx/long_audio.html">ASR long-recording measurements</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../developer_reference/sections/benchmarks_and_profiling.html">Benchmarks &amp; Profiling</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/profiler.html">Request-level profiler</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/asr_bench.html">ASR benchmark runbook</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/tts_bench.html">TTS benchmark runbook</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/omni_offline_bench.html">MiniCPM-o offline benchmark runbook</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/qwen3_asr_concurrency_profile.html">Qwen3-ASR High-Concurrency Benchmark and Bottleneck Profile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/qwen3_asr_dflash_benchmarks.html">Qwen3-ASR DFlash Benchmarks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/omni_reference_results.html">Omni Understanding Reference Results, May 2026</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../developer_reference/sections/contributing_and_ci.html">Contributing &amp; CI</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/contribution_guide.html">Contribution Guide</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/ci_labels.html">CI Workflows and Labels</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../developer_reference/bump_version.html">Bumping the SGLang Pin</a></li>
+</ul>
+</details></li>
 </ul>
 
     </div>
@@ -531,7 +673,13 @@
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#recommended-single-h200-tp1">Recommended Single-H200 TP1</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#known-limitations">Known Limitations</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#apple-silicon-native-mlx">Apple Silicon: native MLX</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#known-limitations">Known limitations</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#all-platforms">All platforms</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuda">CUDA</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ascend-npu">Ascend NPU</a></li>
+</ul>
+</li>
 </ul>
             </nav>
         </div>
@@ -579,9 +727,11 @@ the checkpoint:</p>
 <span class="w">  </span>--port<span class="w"> </span><span class="m">8000</span>
 </pre></div>
 </div>
-<p>The provided configuration enables the AR and acoustic-tail CUDA graphs and a fixed-width CUDA
-graph for streaming AudioVAE transitions. Non-streaming full-sequence AudioVAE decode remains
-compact eager, and requests are non-streaming unless <code class="docutils literal notranslate"><span class="pre">stream</span></code> is set.</p>
+<p>The provided configuration enables the AR, acoustic-tail, and prefill CUDA graphs and a
+fixed-width CUDA graph for streaming AudioVAE transitions. Prefill uses the breakable backend
+(<code class="docutils literal notranslate"><span class="pre">cuda_graph_backend_prefill</span></code>) with token buckets up to 512; longer prefills run eager.
+Non-streaming full-sequence AudioVAE decode remains compact eager, and requests are non-streaming
+unless <code class="docutils literal notranslate"><span class="pre">stream</span></code> is set.</p>
 <p>For non-streaming requests, <code class="docutils literal notranslate"><span class="pre">audio_decode</span></code> sends the complete generated latent sequence through
 one full-sequence AudioVAE decode. Streaming requests use the separate incremental AudioVAE path
 with request-local cache and overlap state. Older configs need three changes, all enforced
@@ -764,14 +914,11 @@ both <code class="docutils literal notranslate"><span class="pre">en</span></cod
 </div>
 <p>With the Ming-TTS server running on port 8000, generate each scenario by
 substituting its language, flags, and output directory in this command:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>benchmarks.eval.benchmark_tts_seedtts<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--generate-only<span class="w"> </span>--use-existing-server<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--base-url<span class="w"> </span>http://127.0.0.1:8000<span class="w"> </span><span class="se">\</span>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>benchmarks<span class="w"> </span>run<span class="w"> </span>tts/seedtts-&lt;lang&gt;<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--model<span class="w"> </span>ming-omni-tts<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--meta<span class="w"> </span>zhaochenyang20/seed-tts-eval-arrow<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--output-dir<span class="w"> </span>&lt;output-directory&gt;<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--lang<span class="w"> </span>&lt;lang&gt;<span class="w"> </span>--ref-format<span class="w"> </span>references<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--max-new-tokens<span class="w"> </span><span class="m">256</span><span class="w"> </span>--max-concurrency<span class="w"> </span><span class="m">8</span><span class="w"> </span>--warmup<span class="w"> </span><span class="m">8</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--ref-format<span class="w"> </span>references<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--max-tokens<span class="w"> </span><span class="m">256</span><span class="w"> </span>--concurrency<span class="w"> </span><span class="m">8</span><span class="w"> </span>--warmup<span class="w"> </span><span class="m">8</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>&lt;scenario-flags&gt;
 </pre></div>
 </div>
@@ -782,17 +929,11 @@ another terminal:</p>
 <span class="w">  </span>--port<span class="w"> </span><span class="m">8100</span>
 </pre></div>
 </div>
-<p>Then transcribe each output directory with the same language and scenario
-flags used for generation:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>benchmarks.eval.benchmark_tts_seedtts<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--transcribe-only<span class="w"> </span>--use-existing-server<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--host<span class="w"> </span><span class="m">127</span>.0.0.1<span class="w"> </span>--port<span class="w"> </span><span class="m">8100</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--model<span class="w"> </span>ming-omni-tts<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--meta<span class="w"> </span>zhaochenyang20/seed-tts-eval-arrow<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--output-dir<span class="w"> </span>&lt;output-directory&gt;<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--lang<span class="w"> </span>&lt;lang&gt;<span class="w"> </span>--ref-format<span class="w"> </span>references<span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>--max-new-tokens<span class="w"> </span><span class="m">256</span><span class="w"> </span>--max-concurrency<span class="w"> </span><span class="m">8</span><span class="w"> </span>--asr-concurrency<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
-<span class="w">  </span>&lt;scenario-flags&gt;
+<p>Then transcribe each output directory; <code class="docutils literal notranslate"><span class="pre">score</span></code> reads the language and
+scenario from the run’s results:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>benchmarks<span class="w"> </span>score<span class="w"> </span>&lt;output-directory&gt;<span class="w"> </span>--metrics<span class="w"> </span>wer<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--asr-base-url<span class="w"> </span>http://127.0.0.1:8100<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--asr-concurrency<span class="w"> </span><span class="m">1</span>
 </pre></div>
 </div>
 </section>
@@ -800,7 +941,8 @@ flags used for generation:</p>
 <h2>Benchmark Results<a class="headerlink" href="#benchmark-results" title="Link to this heading">#</a></h2>
 <section id="recommended-single-h200-tp1">
 <h3>Recommended Single-H200 TP1<a class="headerlink" href="#recommended-single-h200-tp1" title="Link to this heading">#</a></h3>
-<p>The recommended TP1 configuration was evaluated on <strong>1× H200 141 GB</strong> with concurrency 8, eight warmup requests, and the full Seed-TTS-Eval EN and ZH splits. Streaming used two initial patches followed by four-patch steady groups, with the AR, acoustic-tail, and streaming AudioVAE CUDA graphs enabled. Non-streaming requests continued to use compact full-sequence AudioVAE eager decode.</p>
+<p>The recommended TP1 configuration was evaluated on <strong>1× H200 141 GB</strong> with concurrency 8, eight warmup requests, and the full Seed-TTS-Eval EN and ZH splits. Streaming used two initial patches followed by four-patch steady groups, with the AR, breakable prefill, acoustic-tail, and streaming AudioVAE CUDA graphs enabled. Non-streaming requests continued to use compact full-sequence AudioVAE eager decode.</p>
+<p><code class="docutils literal notranslate"><span class="pre">Corpus</span> <span class="pre">WER/CER</span></code> is the micro-averaged corpus rate over every sample, including outliers. The scorer splits Chinese into characters, so its ZH rate is a CER even though the log labels it WER.</p>
 <p>Streaming:</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -821,45 +963,45 @@ flags used for generation:</p>
 <td><p>EN</p></td>
 <td class="text-right"><p>1088</p></td>
 <td class="text-right"><p>0</p></td>
-<td class="text-right"><p>0.95%</p></td>
-<td class="text-right"><p>0.1620</p></td>
-<td class="text-right"><p>0.764</p></td>
-<td class="text-right"><p>0.3380</p></td>
-<td class="text-right"><p>10.456</p></td>
-<td class="text-right"><p>49.428</p></td>
+<td class="text-right"><p>0.96%</p></td>
+<td class="text-right"><p>0.0950</p></td>
+<td class="text-right"><p>0.450</p></td>
+<td class="text-right"><p>0.1992</p></td>
+<td class="text-right"><p>17.743</p></td>
+<td class="text-right"><p>84.201</p></td>
 </tr>
 <tr class="row-odd"><td><p>text-only</p></td>
 <td><p>ZH</p></td>
 <td class="text-right"><p>2020</p></td>
 <td class="text-right"><p>0</p></td>
-<td class="text-right"><p>0.64%</p></td>
-<td class="text-right"><p>0.1577</p></td>
-<td class="text-right"><p>0.789</p></td>
-<td class="text-right"><p>0.3283</p></td>
-<td class="text-right"><p>10.124</p></td>
-<td class="text-right"><p>50.770</p></td>
+<td class="text-right"><p>0.70%</p></td>
+<td class="text-right"><p>0.0937</p></td>
+<td class="text-right"><p>0.470</p></td>
+<td class="text-right"><p>0.1999</p></td>
+<td class="text-right"><p>17.010</p></td>
+<td class="text-right"><p>85.302</p></td>
 </tr>
 <tr class="row-even"><td><p>reference</p></td>
 <td><p>EN</p></td>
 <td class="text-right"><p>1088</p></td>
 <td class="text-right"><p>0</p></td>
-<td class="text-right"><p>1.25%</p></td>
-<td class="text-right"><p>0.1942</p></td>
-<td class="text-right"><p>0.863</p></td>
-<td class="text-right"><p>0.4501</p></td>
-<td class="text-right"><p>9.247</p></td>
-<td class="text-right"><p>41.769</p></td>
+<td class="text-right"><p>1.03%</p></td>
+<td class="text-right"><p>0.1222</p></td>
+<td class="text-right"><p>0.541</p></td>
+<td class="text-right"><p>0.3091</p></td>
+<td class="text-right"><p>14.759</p></td>
+<td class="text-right"><p>66.595</p></td>
 </tr>
 <tr class="row-odd"><td><p>reference</p></td>
 <td><p>ZH</p></td>
 <td class="text-right"><p>2020</p></td>
 <td class="text-right"><p>0</p></td>
-<td class="text-right"><p>0.66%</p></td>
-<td class="text-right"><p>0.1659</p></td>
-<td class="text-right"><p>0.953</p></td>
-<td class="text-right"><p>0.4081</p></td>
-<td class="text-right"><p>8.381</p></td>
-<td class="text-right"><p>48.285</p></td>
+<td class="text-right"><p>0.62%</p></td>
+<td class="text-right"><p>0.1026</p></td>
+<td class="text-right"><p>0.587</p></td>
+<td class="text-right"><p>0.2780</p></td>
+<td class="text-right"><p>13.621</p></td>
+<td class="text-right"><p>78.198</p></td>
 </tr>
 </tbody>
 </table>
@@ -883,46 +1025,46 @@ flags used for generation:</p>
 <td><p>EN</p></td>
 <td class="text-right"><p>1088</p></td>
 <td class="text-right"><p>0</p></td>
-<td class="text-right"><p>0.95%</p></td>
-<td class="text-right"><p>0.1413</p></td>
-<td class="text-right"><p>0.667</p></td>
-<td class="text-right"><p>11.965</p></td>
-<td class="text-right"><p>56.721</p></td>
+<td class="text-right"><p>0.92%</p></td>
+<td class="text-right"><p>0.0924</p></td>
+<td class="text-right"><p>0.433</p></td>
+<td class="text-right"><p>18.432</p></td>
+<td class="text-right"><p>86.966</p></td>
 </tr>
 <tr class="row-odd"><td><p>text-only</p></td>
 <td><p>ZH</p></td>
 <td class="text-right"><p>2020</p></td>
 <td class="text-right"><p>0</p></td>
 <td class="text-right"><p>0.64%</p></td>
-<td class="text-right"><p>0.1335</p></td>
-<td class="text-right"><p>0.668</p></td>
-<td class="text-right"><p>11.959</p></td>
-<td class="text-right"><p>60.040</p></td>
+<td class="text-right"><p>0.0895</p></td>
+<td class="text-right"><p>0.446</p></td>
+<td class="text-right"><p>17.920</p></td>
+<td class="text-right"><p>89.597</p></td>
 </tr>
 <tr class="row-even"><td><p>reference</p></td>
 <td><p>EN</p></td>
 <td class="text-right"><p>1088</p></td>
 <td class="text-right"><p>0</p></td>
-<td class="text-right"><p>1.26%</p></td>
-<td class="text-right"><p>0.1573</p></td>
-<td class="text-right"><p>0.696</p></td>
-<td class="text-right"><p>11.469</p></td>
-<td class="text-right"><p>51.688</p></td>
+<td class="text-right"><p>1.05%</p></td>
+<td class="text-right"><p>0.1162</p></td>
+<td class="text-right"><p>0.510</p></td>
+<td class="text-right"><p>15.668</p></td>
+<td class="text-right"><p>70.747</p></td>
 </tr>
 <tr class="row-odd"><td><p>reference</p></td>
 <td><p>ZH</p></td>
 <td class="text-right"><p>2020</p></td>
 <td class="text-right"><p>0</p></td>
-<td class="text-right"><p>0.67%</p></td>
-<td class="text-right"><p>0.1254</p></td>
-<td class="text-right"><p>0.718</p></td>
-<td class="text-right"><p>11.127</p></td>
-<td class="text-right"><p>63.931</p></td>
+<td class="text-right"><p>0.78%</p></td>
+<td class="text-right"><p>0.0923</p></td>
+<td class="text-right"><p>0.528</p></td>
+<td class="text-right"><p>15.131</p></td>
+<td class="text-right"><p>87.042</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>All 12,432 requests completed successfully. Streaming returned its first audio payload in 0.33-0.45 seconds, while non-streaming retained higher complete-response throughput. The worst corpus WER was 1.26%, and the worst corpus CER was 0.67%.</p>
+<p>All 12,432 requests completed successfully. Streaming returned its first audio payload in 0.20-0.31 seconds, while non-streaming retained higher complete-response throughput. The worst corpus WER was 1.05%, and the worst corpus CER was 0.78%.</p>
 <p>Streaming playback continuity:</p>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -960,8 +1102,8 @@ flags used for generation:</p>
 </tr>
 <tr class="row-even"><td><p>reference</p></td>
 <td><p>EN</p></td>
-<td class="text-right"><p>1072</p></td>
-<td class="text-right"><p>16</p></td>
+<td class="text-right"><p>1076</p></td>
+<td class="text-right"><p>12</p></td>
 <td class="text-right"><p>0.0000</p></td>
 <td class="text-right"><p>0.0000</p></td>
 <td class="text-right"><p>100.00%</p></td>
@@ -984,8 +1126,73 @@ flags used for generation:</p>
 <p><code class="docutils literal notranslate"><span class="pre">N/A</span></code> means that a request returned one PCM payload, so it had no inter-payload seam to score. Every scored slice has zero P95 and P99 measured playback underrun.</p>
 </section>
 </section>
+<section id="apple-silicon-native-mlx">
+<h2>Apple Silicon: native MLX<a class="headerlink" href="#apple-silicon-native-mlx" title="Link to this heading">#</a></h2>
+<p>The standalone <code class="docutils literal notranslate"><span class="pre">ming_tts_server</span></code> serves <code class="docutils literal notranslate"><span class="pre">/v1/audio/speech</span></code> on an Apple Silicon Mac. Inference runs in C++ with the native runtime’s pinned MLX toolchain, without Python, PyTorch or CUDA. It reads the official BF16 checkpoint and the pinned 4-bit conversion <code class="docutils literal notranslate"><span class="pre">mlx-community/Ming-omni-tts-16.8B-A3B-4bit</span></code>, which also quantizes the acoustic and AudioVAE linear layers; quantization is read from the checkpoint.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>sglang_omni_mlx/native/ci/provision_models.py<span class="w"> </span><span class="s2">"</span><span class="nv">$MING_TTS_DATA</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--model<span class="w"> </span>mlx-community/Ming-omni-tts-16.8B-A3B-4bit
+sglang_omni_mlx/native/scripts/build_runtime.sh<span class="w"> </span><span class="s2">"</span><span class="nv">$MING_TTS_RUNTIME</span><span class="s2">"</span><span class="w"> </span><span class="s2">"</span><span class="nv">$MING_TTS_BUILD</span><span class="s2">"</span>
+<span class="s2">"</span><span class="nv">$MING_TTS_RUNTIME</span><span class="s2">/bin/ming_tts_server"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--model-path<span class="w"> </span><span class="s2">"</span><span class="nv">$MING_TTS_DATA</span><span class="s2">/models/mlx-community_Ming-omni-tts-16.8B-A3B-4bit"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--model-name<span class="w"> </span>ming-omni-tts<span class="w"> </span>--port<span class="w"> </span><span class="m">8000</span>
+</pre></div>
+</div>
+<p>Set <code class="docutils literal notranslate"><span class="pre">MING_TTS_DATA</span></code>, <code class="docutils literal notranslate"><span class="pre">MING_TTS_RUNTIME</span></code> and <code class="docutils literal notranslate"><span class="pre">MING_TTS_BUILD</span></code> to separate local directories. Model provisioning uses the existing CI Python requirements and verifies the revision and hashes in <code class="docutils literal notranslate"><span class="pre">ci/model_pins.json</span></code>. For BF16, pass the directory that <code class="docutils literal notranslate"><span class="pre">hf</span> <span class="pre">download</span> <span class="pre">inclusionAI/Ming-omni-tts-16.8B-A3B</span></code> fills as <code class="docutils literal notranslate"><span class="pre">--model-path</span></code>. For Voxt’s supervisor protocol, launch with <code class="docutils literal notranslate"><span class="pre">--supervised</span> <span class="pre">--model-kind</span> <span class="pre">ming_tts</span> <span class="pre">--model-directory</span> <span class="pre">DIR</span></code>: the server picks a free port and a model name unless <code class="docutils literal notranslate"><span class="pre">--port</span></code> and <code class="docutils literal notranslate"><span class="pre">--model-name</span></code> set them, reports both in a JSON <code class="docutils literal notranslate"><span class="pre">ready</span></code> event on stdout, and stops on <code class="docutils literal notranslate"><span class="pre">{&quot;command&quot;:&quot;shutdown&quot;}</span></code> or when stdin closes.</p>
+<p>The requests under <a class="reference internal" href="#synthesizing-speech"><span class="std std-ref">Synthesizing Speech</span></a> work unchanged except voice cloning. The server cannot read a client’s files, so the reference clip goes inline as a base64 WAV data URL in <code class="docutils literal notranslate"><span class="pre">ref_audio</span></code>, with its transcript in <code class="docutils literal notranslate"><span class="pre">ref_text</span></code>:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">export</span><span class="w"> </span><span class="nv">MING_REFERENCE_WAV</span><span class="o">=</span>/path/to/reference-mono.wav
+<span class="nb">export</span><span class="w"> </span><span class="nv">MING_REFERENCE_TEXT</span><span class="o">=</span><span class="s1">'The exact words spoken in the reference clip.'</span>
+python<span class="w"> </span>-<span class="w"> </span><span class="s">&lt;&lt;'PY' | curl --fail-with-body http://127.0.0.1:8000/v1/audio/speech \</span>
+<span class="s">  -H 'Content-Type: application/json' --data-binary @- --output cloned.wav</span>
+<span class="s">import base64</span>
+<span class="s">import json</span>
+<span class="s">import os</span>
+<span class="s">from pathlib import Path</span>
+
+<span class="s">print(json.dumps({</span>
+<span class="s">    "model": "ming-omni-tts",</span>
+<span class="s">    "input": "Hello, this is a test of reference-conditioned speech.",</span>
+<span class="s">    "ref_text": os.environ["MING_REFERENCE_TEXT"],</span>
+<span class="s">    "ref_audio": "data:audio/wav;base64," + base64.b64encode(</span>
+<span class="s">        Path(os.environ["MING_REFERENCE_WAV"]).read_bytes()</span>
+<span class="s">    ).decode(),</span>
+<span class="s">    "response_format": "wav",</span>
+<span class="s">}))</span>
+<span class="s">PY</span>
+</pre></div>
+</div>
+<p>Otherwise the server reads requests by the CUDA rules under <a class="reference internal" href="#known-limitations"><span class="std std-ref">Known Limitations</span></a>. Where the two differ:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p></p></th>
+<th class="head"><p>CUDA server</p></th>
+<th class="head"><p>Native MLX server</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Reference audio</p></td>
+<td><p>One local file in <code class="docutils literal notranslate"><span class="pre">references</span></code>, or <code class="docutils literal notranslate"><span class="pre">ref_audio</span></code> with <code class="docutils literal notranslate"><span class="pre">ref_text</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">ref_audio</span></code> with <code class="docutils literal notranslate"><span class="pre">ref_text</span></code> only, as a base64 data URL with an audio media type, such as <code class="docutils literal notranslate"><span class="pre">data:audio/wav;base64,...</span></code>, read by the CUDA server’s data URL rules; <code class="docutils literal notranslate"><span class="pre">references</span></code> is refused. The WAV is mono 8/16/24/32-bit PCM or 32/64-bit float at any common rate, 0.1 to 30 seconds long, resampled from its own rate to 44.1 kHz for AudioVAE and 16 kHz for CampPlus as on CUDA</p></td>
+</tr>
+<tr class="row-odd"><td><p>CampPlus</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">campplus.onnx</span></code> through ONNX Runtime</p></td>
+<td><p>The same <code class="docutils literal notranslate"><span class="pre">campplus.onnx</span></code> weights, or the <code class="docutils literal notranslate"><span class="pre">campplus.safetensors</span></code> copy that the 4-bit checkpoint carries, run in C++ MLX. They load at startup; without either file, reference requests get 400</p></td>
+</tr>
+<tr class="row-even"><td><p>Requests</p></td>
+<td><p>Batched</p></td>
+<td><p>One at a time; <code class="docutils literal notranslate"><span class="pre">--max-queued-requests</span></code> more may wait (2 by default), the rest get 503. A request not done <code class="docutils literal notranslate"><span class="pre">--request-timeout-s</span></code> seconds after it arrives (600 by default) gets 504 or an early end to its stream, and a disconnected client’s request is cancelled. Bodies over 32 MiB get 413</p></td>
+</tr>
+<tr class="row-odd"><td><p>Streaming</p></td>
+<td><p>Two initial patches, then four-patch groups; each group’s audio waits for the next group</p></td>
+<td><p>The same groups, but each holds back only its last latent frame, so audio starts after the first two patches</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
 <section id="known-limitations">
-<h2>Known Limitations<a class="headerlink" href="#known-limitations" title="Link to this heading">#</a></h2>
+<h2>Known limitations<a class="headerlink" href="#known-limitations" title="Link to this heading">#</a></h2>
+<section id="all-platforms">
+<h3>All platforms<a class="headerlink" href="#all-platforms" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><strong>Serving optimizations.</strong> Prefix/radix cache and <code class="docutils literal notranslate"><span class="pre">torch.compile</span></code> are not supported and remain
 disabled in the provided configuration.</p></li>
@@ -999,6 +1206,32 @@ is a pipeline-level setting.</p></li>
 <li><p><strong>Checkpoint coverage.</strong> The current serving implementation supports only the 16.8B-A3B MoE
 checkpoint; the dense 0.5B checkpoint is not supported.</p></li>
 </ul>
+</section>
+<section id="cuda">
+<h3>CUDA<a class="headerlink" href="#cuda" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>The provided configuration enables the AR and acoustic-tail CUDA graphs and a fixed-width CUDA graph for streaming AudioVAE transitions. Non-streaming full-sequence AudioVAE decode remains compact eager.</p></li>
+<li><p>Streaming AudioVAE automatically uses Triton BTH upsampling when Triton is available and the input is a non-empty CUDA BF16 BTH tensor with non-negative strides; other streaming inputs use the existing PyTorch upsampler, and non-streaming AudioVAE decode is unchanged.</p></li>
+</ul>
+</section>
+<section id="ascend-npu">
+<h3>Ascend NPU<a class="headerlink" href="#ascend-npu" title="Link to this heading">#</a></h3>
+<p>Start the server with the NPU pipeline configuration:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>sgl-omni<span class="w"> </span>serve<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--model-path<span class="w"> </span>inclusionAI/Ming-omni-tts-16.8B-A3B<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--config<span class="w"> </span>examples/configs/ming_omni_tts_npu.yaml<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--port<span class="w"> </span><span class="m">8000</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>On Ascend NPU, <code class="docutils literal notranslate"><span class="pre">preprocessing</span></code> stays on CPU, and <code class="docutils literal notranslate"><span class="pre">reference_encode</span></code>, <code class="docutils literal notranslate"><span class="pre">tts_engine</span></code> and <code class="docutils literal notranslate"><span class="pre">audio_decode</span></code> co-locate on one NPU device with declared memory fractions (0.08 / 0.72 / 0.12). <code class="docutils literal notranslate"><span class="pre">tts_engine</span></code> uses SGLang’s <code class="docutils literal notranslate"><span class="pre">ascend</span></code> attention backend and keeps AR decode graphs enabled.</p></li>
+<li><p>On Ascend NPU, the acoustic tail rotates Q/K with the Ascend fused rotary op, wrapped to the joint in-place ABI in <a class="reference download internal" download="" href="../_downloads/c59ac75f5d84e698e3ba8a396b16331b/npu.py"><span class="xref download myst">npu.py</span></a>.</p></li>
+<li><p>On Ascend NPU, the ISTFT overlap-add runs on the device: <code class="docutils literal notranslate"><span class="pre">torch.nn.functional.fold</span></code> faults the Ascend vector core once its kernel reaches 3071 samples, and Ming’s <code class="docutils literal notranslate"><span class="pre">n_fft=3528</span></code> exceeds that, so the NPU platform supplies a slice-summed equivalent.</p></li>
+<li><p>On Ascend NPU, streaming <code class="docutils literal notranslate"><span class="pre">audio_decode</span></code> captures and replays its AudioVAE graph; the transition state holds no CUDA-specific calls.</p></li>
+<li><p>On Ascend NPU, reference audio is decoded through the soundfile fallback when TorchCodec is unavailable.</p></li>
+<li><p>Validated on Ascend 910.</p></li>
+</ul>
+</section>
 </section>
 </section>
 
@@ -1014,20 +1247,20 @@ checkpoint; the dense 0.5B checkpoint is not supported.</p></li>
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="llada2_uni.html"
+       href="ming_omni.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">LLaDA2.0-Uni</p>
+        <p class="prev-next-title">Ming-Omni</p>
       </div>
     </a>
     <a class="right-next"
-       href="ming3_asr.html"
+       href="companies/map.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Ming-3.0-asr-tiny</p>
+        <p class="prev-next-title">M·A·P</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -1063,7 +1296,13 @@ checkpoint; the dense 0.5B checkpoint is not supported.</p></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#recommended-single-h200-tp1">Recommended Single-H200 TP1</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#known-limitations">Known Limitations</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#apple-silicon-native-mlx">Apple Silicon: native MLX</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#known-limitations">Known limitations</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#all-platforms">All platforms</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cuda">CUDA</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#ascend-npu">Ascend NPU</a></li>
+</ul>
+</li>
 </ul>
   </nav></div>
 
@@ -1097,7 +1336,7 @@ By SGLang-Omni Team
   
   <div class="footer-item">
     <p class="last-updated">
-  Last updated on Oct 23, 2026.
+  Last updated on Dec 23, 2026.
   <br/>
 </p>
   </div>

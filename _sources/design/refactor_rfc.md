@@ -65,7 +65,7 @@ Text form: `HTTP API / WebSocket → Client → Coordinator → Stage → [Sched
 
 ### Directory Layout
 
-```
+```text
 sglang_omni/
 ├── pipeline/           # Inter-stage orchestration (model-agnostic)
 ├── scheduling/         # Scheduling loops (OmniScheduler, SimpleScheduler)
@@ -291,7 +291,7 @@ All schedulers share the same interface: `inbox`, `outbox`, `start()`, `stop()`,
 
 ### OmniScheduler — Composition with SGLang
 
-For AR stages. Subset of SGLang Scheduler — reuses `get_next_batch_to_run()`, `run_batch()`, `process_batch_result()`, `event_loop_normal()`. (Overlap scheduling ended up unsupported: the `Req.inflight_middle_chunks` decrement lags one iteration on that loop, so `_event_loop_overlap` refuses to run.)
+For AR stages. Subset of SGLang Scheduler — reuses `get_next_batch_to_run()`, `run_batch()`, `process_batch_result()`, `event_loop_normal()`. (SGLang's overlap loop ended up unused: it has no handling for SGLang-Omni's chunk boundaries, so `event_loop_overlap` raises. A stage with a speculative worker overlaps through `event_loop_spec_overlap`.)
 
 - **Reused from SGLang:** `get_next_batch_to_run()`, `process_batch_result()`, `self_check_during_idle()` — KV cache management, prefill/decode scheduling, tree cache, dLLM support
 - **Overridden:** `init` (skip ZMQ/tokenizer/metrics), `recv_requests()` (drain inbox, route stream chunks to per-request state), `process_input_requests()` (`request_builder` conversion), `run_batch()` (delegate to ModelRunner), `send_to_tokenizer()` (no-op)
@@ -351,7 +351,7 @@ class OutgoingMessage:
 
 ## Model Runner + Callbacks
 
-```
+```text
 ForwardBatch → before_*() → custom_*_forward() or standard forward → post_*() → sample/output
                     ↑ hook             ↑ explicit custom path          ↑ hook
 ```
@@ -503,7 +503,7 @@ The model class handles steps 1–6 inside `forward()`. `FeedbackARModelRunner` 
 
 Every model follows the same file structure:
 
-```
+```text
 models/<model_name>/
 ├── config.py              — Pipeline config (stage definitions, GPU placement)
 ├── stages.py              — Stage factories (returns callable or OmniScheduler)
@@ -519,7 +519,7 @@ models/<model_name>/
 
 ### Qwen3-Omni
 
-```
+```text
 models/qwen3_omni/
 ├── config.py              — 8-stage speech, 6-stage text
 ├── stages.py              — 8 factories
@@ -550,7 +550,7 @@ The "tower" terminology for image/audio encoders follows the official Qwen3-Omni
 
 ### Fish Audio S2-Pro
 
-```
+```text
 models/fishaudio_s2_pro/
 ├── config.py              — 3-stage TTS
 ├── stages.py              — 3 factories
@@ -656,7 +656,7 @@ The `Pipeline` vs `Stages` distinction in code still needs to be sharper: both n
 
 ## Multi-Process Runner
 
-```
+```text
 pipeline/
 ├── stage_workers.py    # StageLaunchConfig, StageWorkerProcessSpec, entrypoint, StageGroup
 └── mp_runner.py        # MultiProcessRunner — orchestrates all groups
